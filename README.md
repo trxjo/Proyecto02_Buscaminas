@@ -70,8 +70,8 @@ javac -version
 Clonar el repositorio 
 
 ```bash
-git clone 
-cd 
+git clone https://github.com/trxjo/Proyecto02_Buscaminas
+cd Proyecto02_Buscaminas/   
 ```
 
 ## Compilar y ejecutar
